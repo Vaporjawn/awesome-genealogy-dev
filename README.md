@@ -6,7 +6,7 @@ This list is for people who write genealogy software, not for people researching
 
 Looking for a GEDCOM parser, a GEDCOM 7 or GEDCOM X library, a family tree chart library for JavaScript or Python, a genealogy API (FamilySearch, WikiTree, Geni, national archives), a DNA segment or kinship tool, handwriting recognition for historical records, or a historical gazetteer? Each is a section below, and each API entry states its auth and rate limits.
 
-Every one of the 148 entries was checked against the live web on 2026-11-26: the URL answers, GitHub repositories are not archived, and descriptions restate what the project or page says about itself. [How entries are verified](docs/METHODOLOGY.md) and how this list differs from the older GEDCOM and genealogy lists are written down.
+Every one of the 145 entries was checked against the live web on 2026-11-30: the URL answers, GitHub repositories are not archived, and descriptions restate what the project or page says about itself. [How entries are verified](docs/METHODOLOGY.md) and how this list differs from the older GEDCOM and genealogy lists are written down.
 
 How to read an entry:
 
@@ -57,7 +57,7 @@ How to read an entry:
 
 ### Other
 
-- [Gramps XML](https://gramps-project.org/wiki/index.php/Gramps_XML) - XML format designed for storing Gramps data in a portable, human- and machine-readable form. *checked by hand, bot-blocked.*
+- [Gramps XML](https://gramps-project.org/wiki/index.php/Gramps_XML) - XML format designed for storing Gramps data in a portable, human- and machine-readable form.
 - [FHISO Extended Legacy Format](https://fhiso.org/TR/elf-serialisation) - FHISO exploratory draft of a GEDCOM-compatible serialisation format with a structured extensibility mechanism. *checked by hand, bot-blocked.*
 
 ## Parsers and Converters
@@ -192,7 +192,7 @@ How to read an entry:
 
 ### AI access
 
-- [Open Archives MCP Server](https://github.com/coret/openarchieven-mcp-server) - MCP server for the Open Archives genealogical search engine. *no license, last push 2026-10.*
+- [Open Archives MCP Server](https://github.com/coret/openarchieven-mcp-server) - MCP server for the Open Archives genealogical search engine. *no license, last push 2026-11.*
 
 ## DNA and Matching Tools
 
@@ -201,7 +201,7 @@ How to read an entry:
 - [DNA Painter](https://dnapainter.com/) - Chromosome mapping and the Shared cM Tool for relationship probabilities.
 - [GEDmatch](https://www.gedmatch.com/) - Upload and compare autosomal DNA kits from several testing companies.
 - [Genetic Affairs](https://geneticaffairs.com/) - DNA match analysis tools for genetic genealogy.
-- [ISOGG Wiki](https://isogg.org/wiki/) - Wiki of the International Society of Genetic Genealogy covering haplogroups, DNA projects and testing. *checked by hand, bot-blocked.*
+- [ISOGG Wiki](https://isogg.org/wiki/) - Wiki of the International Society of Genetic Genealogy covering haplogroups, DNA projects and testing.
 - [YFull](https://www.yfull.com/) - Y-DNA and mtDNA interpretation service that publishes the YTree phylogeny.
 - [Haplogrep 3](https://github.com/genepi/haplogrep3) - Free mtDNA haplogroup classification service, also offered as a web service. *MIT, last push 2026-06.*
 - [Yleaf](https://github.com/genid/Yleaf) - Y-chromosomal haplogroup inference from next-generation sequencing data. *GPL-3.0, last push 2026-11.*
@@ -264,7 +264,6 @@ How to read an entry:
 
 - [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/) - Newberry Library atlas of historical US county boundaries.
 - [IPUMS NHGIS](https://www.nhgis.org/) - Historical US census tables and GIS boundary files from IPUMS.
-- [A Vision of Britain through Time](https://www.visionofbritain.org.uk/) - Online library of British local history with maps and statistics.
 
 ## Data Models and Schemas
 
@@ -298,12 +297,10 @@ How to read an entry:
 
 - [IIIF](https://iiif.io/) - International Image Interoperability Framework, image and presentation APIs for digitized objects.
 - [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) - W3C model for annotating web resources, including images and transcriptions.
-- [ALTO XML](https://www.loc.gov/standards/alto/) - Library of Congress technical metadata schema for layout and text objects.
 - [PAGE-XML](https://github.com/PRImA-Research-Lab/PAGE-XML) - PAGE XML format collection for document image page content. *Apache-2.0, last push 2026-01.*
 
 ### Archives
 
-- [Encoded Archival Description](https://www.loc.gov/ead/) - Library of Congress site for the EAD standard for archival finding aids.
 - [OAI-PMH](https://www.openarchives.org/pmh/) - Open Archives Initiative protocol for metadata harvesting.
 
 ## Research Guides
@@ -317,7 +314,7 @@ How to read an entry:
 ### Developer reading
 
 - [Modern Software Experience](https://www.tamurajones.net/) - Articles on GEDCOM versions, extensions and compatibility.
-- [Gramps Developer Portal](https://www.gramps-project.org/wiki/index.php/Portal:Developers) - Portal for Gramps development, with pointers to source code, getting started and addon development. *checked by hand, bot-blocked.*
+- [Gramps Developer Portal](https://www.gramps-project.org/wiki/index.php/Portal:Developers) - Portal for Gramps development, with pointers to source code, getting started and addon development.
 
 ### Archives and places
 
