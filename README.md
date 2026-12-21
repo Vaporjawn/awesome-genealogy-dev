@@ -6,7 +6,7 @@ This list is for people who write genealogy software, not for people researching
 
 Looking for a GEDCOM parser, a GEDCOM 7 or GEDCOM X library, a family tree chart library for JavaScript or Python, a genealogy API (FamilySearch, WikiTree, Geni, national archives), a DNA segment or kinship tool, handwriting recognition for historical records, or a historical gazetteer? Each is a section below, and each API entry states its auth and rate limits.
 
-Every one of the 148 entries was checked against the live web on 2026-11-26: the URL answers, GitHub repositories are not archived, and descriptions restate what the project or page says about itself. [How entries are verified](docs/METHODOLOGY.md) and how this list differs from the older GEDCOM and genealogy lists are written down.
+Every one of the 145 entries was checked against the live web on 2026-12-21: the URL answers, GitHub repositories are not archived, and descriptions restate what the project or page says about itself. [How entries are verified](docs/METHODOLOGY.md) and how this list differs from the older GEDCOM and genealogy lists are written down.
 
 How to read an entry:
 
@@ -38,8 +38,8 @@ How to read an entry:
 ### GEDCOM 7
 
 - [FamilySearch GEDCOM 7.0 Specification](https://gedcom.io/specifications/FamilySearchGEDCOMv7.html) - Current FamilySearch GEDCOM specification: container format, data types, structures and the GEDZIP file format.
-- [FamilySearch/GEDCOM](https://github.com/FamilySearch/GEDCOM) - Source repository of the GEDCOM 7 specification, including YAML term definitions for the gedcom.io namespace. *Apache-2.0, last push 2026-11.*
-- [GEDCOM Registries](https://github.com/FamilySearch/GEDCOM-registries) - Registry of GEDCOM concepts and extension URIs, with a lookup table from URI to registry file. *no license, last push 2026-11.*
+- [FamilySearch/GEDCOM](https://github.com/FamilySearch/GEDCOM) - Source repository of the GEDCOM 7 specification, including YAML term definitions for the gedcom.io namespace. *Apache-2.0, last push 2026-12.*
+- [GEDCOM Registries](https://github.com/FamilySearch/GEDCOM-registries) - Registry of GEDCOM concepts and extension URIs, with a lookup table from URI to registry file. *no license, last push 2026-12.*
 - [GEDCOM Migration Guide](https://gedcom.io/migrate/) - FamilySearch guide to migrating from GEDCOM 5.5.1 to 7.0.
 - [gedcom.io Tools](https://gedcom.io/tools/) - FamilySearch list of tools for GEDCOM.
 
@@ -53,7 +53,7 @@ How to read an entry:
 - [GEDCOM X JSON Serialization](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) - Specification of the JSON serialization of the GEDCOM X model.
 - [AXGF Specification](https://github.com/plkarin/axgf-spec) - Very new open spec for a JSON-native genealogy exchange format with confidence scoring; unproven outside its own repository. *CC0-1.0, last push 2026-11.*
 - [gedcom (tmcw)](https://github.com/tmcw/gedcom) - JavaScript parser and CLI that translates GEDCOM structure into JSON. *ISC, last push 2025-12.*
-- [gedcom.json](https://github.com/Jisco/gedcom.json) - Converts GEDCOM files to a JSON file or JavaScript object and back. *MIT, last push 2026-03.*
+- [gedcom.json](https://github.com/Jisco/gedcom.json) - Converts GEDCOM files to a JSON file or JavaScript object and back. *MIT, last push 2026-12.*
 
 ### Other
 
@@ -79,12 +79,12 @@ How to read an entry:
 
 - [gedcom5-java](https://github.com/FamilySearch/gedcom5-java) - FamilySearch Java parsers for GEDCOM 5. *Apache-2.0, last push 2026-10.*
 - [gedcom4j](https://github.com/frizbog/gedcom4j) - Java library for reading and writing GEDCOM 5.5 and 5.5.1 files. *no license, last push 2023-06, low activity.*
-- [gedcomx-java](https://github.com/FamilySearch/gedcomx-java) - Java support for GEDCOM X. *Apache-2.0, last push 2026-10.*
+- [gedcomx-java](https://github.com/FamilySearch/gedcomx-java) - Java support for GEDCOM X. *Apache-2.0, last push 2026-12.*
 
 ### Go
 
-- [gedcom (elliotchance)](https://github.com/elliotchance/gedcom) - Go library and CLI tools for encoding, decoding, traversing, merging, comparing, querying and publishing GEDCOM files. *MIT, last push 2026-11.*
-- [gedcom-go](https://github.com/cacack/gedcom-go) - Lossless Go library for reading, writing, validating and converting GEDCOM 5.5, 5.5.1 and 7.0. *MIT, last push 2026-11.*
+- [gedcom (elliotchance)](https://github.com/elliotchance/gedcom) - Go library and CLI tools for encoding, decoding, traversing, merging, comparing, querying and publishing GEDCOM files. *MIT, last push 2026-12.*
+- [gedcom-go](https://github.com/cacack/gedcom-go) - Lossless Go library for reading, writing, validating and converting GEDCOM 5.5, 5.5.1 and 7.0. *MIT, last push 2026-12.*
 
 ### Rust
 
@@ -93,12 +93,12 @@ How to read an entry:
 
 ### .NET
 
-- [GeneGenie.Gedcom](https://github.com/TheGeneGenieProject/GeneGenie.Gedcom) - .NET library for loading, saving and analyzing GEDCOM family trees. *AGPL-3.0, last push 2026-11.*
+- [GeneGenie.Gedcom](https://github.com/TheGeneGenieProject/GeneGenie.Gedcom) - .NET library for loading, saving and analyzing GEDCOM family trees. *AGPL-3.0, last push 2026-12.*
 - [gedcomx-csharp](https://github.com/FamilySearch/gedcomx-csharp) - C# libraries for processing GEDCOM X. *Apache-2.0, last push 2023-04, low activity.*
 
 ### PHP
 
-- [magicsunday/gedcom-parser](https://github.com/magicsunday/gedcom-parser) - Streaming GEDCOM 5.5.1 and 7.0 parser for PHP 8.3+ with a fully typed model. *MIT, last push 2026-11.*
+- [magicsunday/gedcom-parser](https://github.com/magicsunday/gedcom-parser) - Streaming GEDCOM 5.5.1 and 7.0 parser for PHP 8.3+ with a fully typed model. *MIT, last push 2026-12.*
 - [php-gedcom](https://github.com/liberusoftware/php-gedcom) - Reading and writing GEDCOM 5.5.1 and GEDCOM X for PHP 8.4. *MIT, last push 2026-07.*
 
 ### Dart and Ruby
@@ -108,20 +108,20 @@ How to read an entry:
 
 ### Converters
 
-- [ged2dot](https://github.com/vmiklos/ged2dot) - Converts GEDCOM to Graphviz DOT. *MPL-2.0, last push 2026-11.*
+- [ged2dot](https://github.com/vmiklos/ged2dot) - Converts GEDCOM to Graphviz DOT. *MPL-2.0, last push 2026-12.*
 - [gedcom5-conversion](https://github.com/FamilySearch/gedcom5-conversion) - FamilySearch utilities for converting GEDCOM 5.5 to GEDCOM X. *no license, last push 2024-04, low activity.*
-- [ged2site](https://github.com/nigelhorne/ged2site) - Creates a family-tree website from a GEDCOM file; written in Perl. *GPL-2.0, last push 2026-11.*
+- [ged2site](https://github.com/nigelhorne/ged2site) - Creates a family-tree website from a GEDCOM file; written in Perl. *GPL-2.0, last push 2026-12.*
 - [GEDCOM to Visual Map](https://github.com/D-Jeffrey/gedcom-to-visualmap) - Builds Folium or KML maps from GEDCOM data, geocoding the places it finds. *MIT, last push 2026-09.*
-- [gedcom-cli](https://github.com/cacack/gedcom-cli) - Command-line tool for inspecting, validating and correcting GEDCOM files, built on gedcom-go. *MIT, last push 2026-11.*
+- [gedcom-cli](https://github.com/cacack/gedcom-cli) - Command-line tool for inspecting, validating and correcting GEDCOM files, built on gedcom-go. *MIT, last push 2026-12.*
 
 ## Tree Visualization Libraries
 
 ### JavaScript and D3
 
 - [family-chart](https://github.com/donatso/family-chart) - Family-tree visualization built on D3, with tree filtering, card variants and code generation for React, Vue, HTML and JSON. *MIT, last push 2026-04.*
-- [topola](https://github.com/PeWu/topola) - Library that renders genealogy charts as SVG: ancestors, descendants, hourglass and relatives. *Apache-2.0, last push 2026-11.*
+- [topola](https://github.com/PeWu/topola) - Library that renders genealogy charts as SVG: ancestors, descendants, hourglass and relatives. *Apache-2.0, last push 2026-12.*
 - [dTree](https://github.com/ErikGartner/dTree) - D3 library for visualizing data trees with multiple parents, such as family trees. *MIT, last push 2024-05, low activity.*
-- [d3-dag](https://github.com/erikbrinkman/d3-dag) - Layout algorithms for directed acyclic graphs, which fit family trees where people have several partners. *MIT, last push 2026-11.*
+- [d3-dag](https://github.com/erikbrinkman/d3-dag) - Layout algorithms for directed acyclic graphs, which fit family trees where people have several partners. *MIT, last push 2026-12.*
 - [relatives-tree](https://github.com/SanichKotikov/relatives-tree) - Calculates data for family-tree nodes and connectors from JSON. *MIT, last push 2025-03.*
 - [react-family-tree](https://github.com/SanichKotikov/react-family-tree) - React component that renders a family tree. *MIT, last push 2024-07, low activity.*
 - [PedigreeJS](https://github.com/CCGE-BOADICEA/pedigreejs) - Web tool for building pedigrees, from the CCGE-BOADICEA organization. *GPL-3.0, last push 2026-10.*
@@ -138,28 +138,28 @@ How to read an entry:
 
 - [kinship2](https://cran.r-project.org/package=kinship2) - R routines for family data with a pedigree object, including kinship and identity-by-descent structures.
 - [ggenealogy](https://cran.r-project.org/package=ggenealogy) - R tools for searching genealogical data and visualizing the results.
-- [webtrees-pedigree-chart](https://github.com/magicsunday/webtrees-pedigree-chart) - SVG pedigree chart module for webtrees using D3.js with several layouts. *GPL-3.0, last push 2026-11.*
+- [webtrees-pedigree-chart](https://github.com/magicsunday/webtrees-pedigree-chart) - SVG pedigree chart module for webtrees using D3.js with several layouts. *GPL-3.0, last push 2026-12.*
 
 ## Genealogy Apps (Open Source)
 
 ### Desktop
 
-- [Gramps](https://github.com/gramps-project/gramps) - Source code of the Gramps genealogy program, written in Python. *GPL-2.0, last push 2026-10.*
-- [Gramps Addons](https://github.com/gramps-project/addons-source) - Contributed third-party plugins for Gramps. *GPL-2.0, last push 2026-11.*
-- [GEDKeeper](https://github.com/Serg-Norseman/GEDKeeper) - Cross-platform genealogy database; an MCP server plugin connects it to LLM clients. *GPL-3.0, last push 2026-11.*
+- [Gramps](https://github.com/gramps-project/gramps) - Source code of the Gramps genealogy program, written in Python. *GPL-2.0, last push 2026-12.*
+- [Gramps Addons](https://github.com/gramps-project/addons-source) - Contributed third-party plugins for Gramps. *GPL-2.0, last push 2026-12.*
+- [GEDKeeper](https://github.com/Serg-Norseman/GEDKeeper) - Cross-platform genealogy database; an MCP server plugin connects it to LLM clients. *GPL-3.0, last push 2026-12.*
 - [Ancestris](https://www.ancestris.org/) - Free genealogy software for Windows, Mac and Linux that follows the GEDCOM standard.
-- [Family Gem](https://github.com/michelesalvador/FamilyGem) - Android family-tree app that imports and exports GEDCOM. *GPL-3.0, last push 2026-10.*
+- [Family Gem](https://github.com/michelesalvador/FamilyGem) - Android family-tree app that imports and exports GEDCOM. *GPL-3.0, last push 2026-12.*
 
 ### Web and self-hosted
 
-- [Gramps Web](https://github.com/gramps-project/gramps-web) - Open-source online genealogy system built on Gramps. *AGPL-3.0, last push 2026-11.*
-- [webtrees](https://github.com/fisharebest/webtrees) - Online collaborative genealogy application written in PHP. *GPL-3.0, last push 2026-11.*
-- [GeneWeb](https://github.com/geneweb/geneweb) - OCaml genealogy software with a web interface; the engine behind large public databases such as Roglo. *GPL-2.0, last push 2026-11.*
-- [Genealogy (MGeurts)](https://github.com/MGeurts/genealogy) - Laravel family-tree application for recording family members and their relationships. *MIT, last push 2026-11.*
-- [Liberu Genealogy](https://github.com/liberu-genealogy/genealogy-laravel) - Genealogy and family-tree application built with Laravel, Filament and Livewire. *MIT, last push 2026-11.*
+- [Gramps Web](https://github.com/gramps-project/gramps-web) - Open-source online genealogy system built on Gramps. *AGPL-3.0, last push 2026-12.*
+- [webtrees](https://github.com/fisharebest/webtrees) - Online collaborative genealogy application written in PHP. *GPL-3.0, last push 2026-12.*
+- [GeneWeb](https://github.com/geneweb/geneweb) - OCaml genealogy software with a web interface; the engine behind large public databases such as Roglo. *GPL-2.0, last push 2026-12.*
+- [Genealogy (MGeurts)](https://github.com/MGeurts/genealogy) - Laravel family-tree application for recording family members and their relationships. *MIT, last push 2026-12.*
+- [Liberu Genealogy](https://github.com/liberu-genealogy/genealogy-laravel) - Genealogy and family-tree application built with Laravel, Filament and Livewire. *MIT, last push 2026-12.*
 - [Genea](https://github.com/genea-app/genea-app) - Serverless browser app for viewing and editing GEDCOM family trees. *MIT, last push 2025-12.*
-- [Betty](https://github.com/bartfeenstra/betty) - Builds interactive genealogy websites from Gramps and GEDCOM data. *GPL-3.0, last push 2026-11.*
-- [giapha-os](https://github.com/homielab/giapha-os) - Family genealogy application for exploring family trees and managing members. *MIT, last push 2026-11.*
+- [Betty](https://github.com/bartfeenstra/betty) - Builds interactive genealogy websites from Gramps and GEDCOM data. *GPL-3.0, last push 2026-12.*
+- [giapha-os](https://github.com/homielab/giapha-os) - Family genealogy application for exploring family trees and managing members. *MIT, last push 2026-12.*
 
 ### Notes and plugins
 
@@ -172,7 +172,7 @@ How to read an entry:
 - [FamilySearch API](https://developers.familysearch.org/) - REST API with resources for genealogies, pedigree, names, search and match, and places, plus photos and stories. **Auth:** OAuth 2 access token; apps need approval and keys through a third-party service provider application. **Limits:** No charge; throttle values not published in the docs read. ([source](https://developers.familysearch.org/))
 - [WikiTree API](https://github.com/wikitree/wikitree-api) - Documentation and examples for the WikiTree API. **Auth:** None for public profiles; login needed for private ones. **Limits:** Calls without an appId parameter face strict rate limits; numbers not published. ([source](https://github.com/wikitree/wikitree-api/blob/main/README.md)) *no license, last push 2026-09.*
 - [Geni API](https://www.geni.com/platform/developer/help) - REST API with profile, union, document, photo, project and world-family-tree resources. **Auth:** OAuth 2 app registration. **Limits:** Per-app rate limit reported in X-API-Rate-Limit, X-API-Rate-Remaining and X-API-Rate-Window headers; values can change without notice. ([source](https://www.geni.com/platform/developer/help/rate_limits))
-- [Gramps Web API](https://github.com/gramps-project/gramps-web-api) - RESTful web API for a Gramps database; the backend of Gramps Web. **Auth:** Controlled by your own deployment; see the Gramps Web API documentation. **Limits:** None imposed by a provider; you host it. ([source](https://gramps-project.github.io/gramps-web-api/)) *AGPL-3.0, last push 2026-11.*
+- [Gramps Web API](https://github.com/gramps-project/gramps-web-api) - RESTful web API for a Gramps database; the backend of Gramps Web. **Auth:** Controlled by your own deployment; see the Gramps Web API documentation. **Limits:** None imposed by a provider; you host it. ([source](https://gramps-project.github.io/gramps-web-api/)) *AGPL-3.0, last push 2026-12.*
 
 ### National and open archives
 
@@ -181,7 +181,6 @@ How to read an entry:
 - [Library of Congress JSON API](https://www.loc.gov/apis/) - JSON and YAML API of loc.gov for digitized collections; Chronicling America has its own API page. **Auth:** None. **Limits:** 20 requests per minute on the JSON/YAML API, blocked for 1 hour when exceeded; text and image services allow 150 per minute. ([source](https://www.loc.gov/apis/json-and-yaml/working-within-limits/))
 - [Open Archives API](https://www.openarchieven.nl/api/docs/) - Search API for the Open Archives genealogical search engine. **Auth:** None for most methods; methods marked with an asterisk need a key. **Limits:** 4 requests per second per IP address by default. ([source](https://www.openarchieven.nl/api/docs/))
 - [Europeana APIs](https://apis.europeana.eu/) - Search, Record and IIIF APIs for digitized cultural heritage from European institutions. **Auth:** Free personal API key from a Europeana account (a keyless request returns 401). **Limits:** Usage limit enforced with HTTP 429; quota not verified. ([source](https://apis.europeana.eu/))
-- [Trove API](https://trove.nla.gov.au/about/create-something/using-api) - National Library of Australia API for Trove content. **Auth:** API key after accepting the terms; needs a Trove account. **Limits:** Rate shown in your Trove account; not published on the page read. ([source](https://trove.nla.gov.au/about/create-something/using-api))
 - [DPLA API](https://pro.dp.la/developers/api-codex) - API for metadata in the Digital Public Library of America. **Auth:** API key, appended as api_key to each request. **Limits:** Not verified. ([source](https://pro.dp.la/developers/api-codex))
 - [Internet Archive Developer Portal](https://archive.org/developers/) - Developer portal for Internet Archive APIs covering item metadata, search, uploads and OCR. **Auth:** None for read calls tested; credentials needed for writes. **Limits:** Not verified. ([source](https://archive.org/developers/))
 
@@ -192,7 +191,7 @@ How to read an entry:
 
 ### AI access
 
-- [Open Archives MCP Server](https://github.com/coret/openarchieven-mcp-server) - MCP server for the Open Archives genealogical search engine. *no license, last push 2026-10.*
+- [Open Archives MCP Server](https://github.com/coret/openarchieven-mcp-server) - MCP server for the Open Archives genealogical search engine. *no license, last push 2026-11.*
 
 ## DNA and Matching Tools
 
@@ -201,10 +200,10 @@ How to read an entry:
 - [DNA Painter](https://dnapainter.com/) - Chromosome mapping and the Shared cM Tool for relationship probabilities.
 - [GEDmatch](https://www.gedmatch.com/) - Upload and compare autosomal DNA kits from several testing companies.
 - [Genetic Affairs](https://geneticaffairs.com/) - DNA match analysis tools for genetic genealogy.
-- [ISOGG Wiki](https://isogg.org/wiki/) - Wiki of the International Society of Genetic Genealogy covering haplogroups, DNA projects and testing. *checked by hand, bot-blocked.*
+- [ISOGG Wiki](https://isogg.org/wiki/) - Wiki of the International Society of Genetic Genealogy covering haplogroups, DNA projects and testing.
 - [YFull](https://www.yfull.com/) - Y-DNA and mtDNA interpretation service that publishes the YTree phylogeny.
 - [Haplogrep 3](https://github.com/genepi/haplogrep3) - Free mtDNA haplogroup classification service, also offered as a web service. *MIT, last push 2026-06.*
-- [Yleaf](https://github.com/genid/Yleaf) - Y-chromosomal haplogroup inference from next-generation sequencing data. *GPL-3.0, last push 2026-11.*
+- [Yleaf](https://github.com/genid/Yleaf) - Y-chromosomal haplogroup inference from next-generation sequencing data. *GPL-3.0, last push 2026-12.*
 - [ped-sim](https://github.com/williamslab/ped-sim) - Program that simulates pedigree structures. *GPL-3.0, last push 2026-08.*
 - [hap-ibd](https://github.com/browning-lab/hap-ibd) - Detects identity-by-descent segments in phased genotype data. *no license, last push 2024-06, low activity.*
 - [PLINK 2](https://www.cog-genomics.org/plink/2.0/) - Toolkit for genotype data analysis.
@@ -212,11 +211,11 @@ How to read an entry:
 
 ### Record linkage and names
 
-- [Splink](https://github.com/moj-analytical-services/splink) - Probabilistic record linkage with several SQL backends. *MIT, last push 2026-11.*
+- [Splink](https://github.com/moj-analytical-services/splink) - Probabilistic record linkage with several SQL backends. *MIT, last push 2026-12.*
 - [dedupe](https://github.com/dedupeio/dedupe) - Python library for fuzzy matching, record deduplication and entity resolution. *MIT, last push 2025-07.*
 - [recordlinkage](https://github.com/J535D165/recordlinkage) - Modular Python toolkit for record linkage and duplicate detection. *BSD-3-Clause, last push 2024-02, low activity.*
 - [jellyfish](https://github.com/jamesturk/jellyfish) - Python library for approximate and phonetic string matching. *MIT, last push 2026-10.*
-- [python-nameparser](https://github.com/derek73/python-nameparser) - Parses human names into title, given, middle, family, suffix, nickname and maiden name. *no license, last push 2026-11.*
+- [python-nameparser](https://github.com/derek73/python-nameparser) - Parses human names into title, given, middle, family, suffix, nickname and maiden name. *no license, last push 2026-12.*
 
 ## OCR and Handwriting Recognition for Records
 
@@ -225,22 +224,22 @@ How to read an entry:
 - [Transkribus](https://www.transkribus.org/) - Platform for text recognition, layout detection, model training, search and publishing, with a developer API.
 - [eScriptorium](https://gitlab.com/scripta/escriptorium) - Open-source web platform for transcribing and segmenting historical documents.
 - [OCR4all](https://github.com/OCR4all/OCR4all) - Provides OCR services through web applications. *MIT, last push 2026-09.*
-- [FromThePage](https://github.com/benwbrum/fromthepage) - Wiki-like application for crowdsourcing transcription of handwritten documents. *AGPL-3.0, last push 2026-11.*
+- [FromThePage](https://github.com/benwbrum/fromthepage) - Wiki-like application for crowdsourcing transcription of handwritten documents. *AGPL-3.0, last push 2026-12.*
 
 ### Engines and models
 
-- [Kraken](https://github.com/mittagessen/kraken) - OCR engine for all the languages. *Apache-2.0, last push 2026-11.*
-- [Tesseract](https://github.com/tesseract-ocr/tesseract) - Open-source OCR engine. *Apache-2.0, last push 2026-11.*
-- [Calamari](https://github.com/Calamari-OCR/calamari) - Line-based text recognition engine based on OCRopy. *GPL-3.0, last push 2026-06.*
-- [Loghi](https://github.com/knaw-huc/loghi) - Toolkit for handwritten text recognition and OCR from the KNAW Humanities Cluster. *MIT, last push 2026-10.*
+- [Kraken](https://github.com/mittagessen/kraken) - OCR engine for all the languages. *Apache-2.0, last push 2026-12.*
+- [Tesseract](https://github.com/tesseract-ocr/tesseract) - Open-source OCR engine. *Apache-2.0, last push 2026-12.*
+- [Calamari](https://github.com/Calamari-OCR/calamari) - Line-based text recognition engine based on OCRopy. *GPL-3.0, last push 2026-12.*
+- [Loghi](https://github.com/knaw-huc/loghi) - Toolkit for handwritten text recognition and OCR from the KNAW Humanities Cluster. *MIT, last push 2026-12.*
 - [PyLaia](https://github.com/jpuigcerver/PyLaia) - Deep-learning toolkit for handwritten document analysis. *MIT, last push 2025-10.*
-- [docTR](https://github.com/mindee/doctr) - Library for OCR-related tasks powered by deep learning. *Apache-2.0, last push 2026-11.*
+- [docTR](https://github.com/mindee/doctr) - Library for OCR-related tasks powered by deep learning. *Apache-2.0, last push 2026-12.*
 - [TrOCR Handwritten](https://huggingface.co/microsoft/trocr-base-handwritten) - Transformer-based model for recognizing handwriting in single text-line images.
 
 ### Data and tools
 
 - [HTR-United](https://htr-united.github.io/) - Catalogue of open ground-truth datasets for handwritten and printed text recognition.
-- [Tropy](https://github.com/tropy/tropy) - Research photo management for archival photographs. *no license, last push 2026-11.*
+- [Tropy](https://github.com/tropy/tropy) - Research photo management for archival photographs. *no license, last push 2026-12.*
 
 ## Geocoding and Historical Places
 
@@ -248,7 +247,7 @@ How to read an entry:
 
 - [GeoNames](https://www.geonames.org/export/web-services.html) - Gazetteer web services; every request needs a registered username. **Auth:** Free account; username parameter required on every request (a keyless call returns 401). **Limits:** 10,000 credits per day and 1,000 credits per hour per username on the free service. ([source](https://www.geonames.org/export/))
 - [Nominatim Usage Policy](https://operations.osmfoundation.org/policies/nominatim/) - Rules for the public OpenStreetMap geocoder: identify your app and stay at or below one request per second. **Auth:** None; a valid Referer or User-Agent is required. **Limits:** Absolute maximum of 1 request per second, no heavy use. ([source](https://operations.osmfoundation.org/policies/nominatim/))
-- [Photon](https://github.com/komoot/photon) - Open-source geocoder for OpenStreetMap data. *Apache-2.0, last push 2026-11.*
+- [Photon](https://github.com/komoot/photon) - Open-source geocoder for OpenStreetMap data. *Apache-2.0, last push 2026-12.*
 - [Pelias](https://github.com/pelias/pelias) - Modular open-source geocoder built on Elasticsearch. *MIT, last push 2026-07.*
 - [geopy](https://github.com/geopy/geopy) - Geocoding library for Python. *MIT, last push 2026-07.*
 
@@ -262,9 +261,7 @@ How to read an entry:
 
 ### Boundaries
 
-- [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/) - Newberry Library atlas of historical US county boundaries.
 - [IPUMS NHGIS](https://www.nhgis.org/) - Historical US census tables and GIS boundary files from IPUMS.
-- [A Vision of Britain through Time](https://www.visionofbritain.org.uk/) - Online library of British local history with maps and statistics.
 
 ## Data Models and Schemas
 

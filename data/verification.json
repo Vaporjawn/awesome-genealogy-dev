@@ -12,7 +12,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 1,
@@ -27,7 +27,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 2,
@@ -42,15 +42,15 @@
   "repo": {
    "full_name": "FamilySearch/GEDCOM",
    "archived": false,
-   "pushed_at": "2026-11-19T23:47:20Z",
+   "pushed_at": "2026-12-16T17:23:07Z",
    "license": "Apache-2.0",
-   "stars": 289,
+   "stars": 296,
    "description": null,
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 3,
@@ -65,7 +65,7 @@
   "repo": {
    "full_name": "FamilySearch/GEDCOM-registries",
    "archived": false,
-   "pushed_at": "2026-11-21T16:46:28Z",
+   "pushed_at": "2026-12-19T17:28:17Z",
    "license": null,
    "stars": 6,
    "description": null,
@@ -73,7 +73,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 4,
@@ -88,7 +88,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 5,
@@ -103,7 +103,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 6,
@@ -118,7 +118,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 7,
@@ -135,13 +135,13 @@
    "archived": false,
    "pushed_at": "2026-04-29T18:31:32Z",
    "license": "Apache-2.0",
-   "stars": 396,
+   "stars": 398,
    "description": "An open data model and an open serialization format for exchanging genealogical data.",
    "language": null
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 8,
@@ -156,7 +156,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 9,
@@ -179,7 +179,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 10,
@@ -202,7 +202,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 11,
@@ -217,15 +217,15 @@
   "repo": {
    "full_name": "Jisco/gedcom.json",
    "archived": false,
-   "pushed_at": "2026-03-14T07:54:09Z",
+   "pushed_at": "2026-12-13T11:13:45Z",
    "license": "MIT",
-   "stars": 31,
+   "stars": 32,
    "description": "Convert GEDCOM Files to an JSON File or an JavaScript-Object and vice versa",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 12,
@@ -240,22 +240,22 @@
   "repo": null,
   "verdict": "manual",
   "reason": "Cloudflare challenge blocks bots; the 2026-08-24 Wayback Machine snapshot was read and describes Gramps XML as the format for storing Gramps data.",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 13,
   "name": "FHISO Extended Legacy Format",
   "url": "https://fhiso.org/TR/elf-serialisation",
   "http": {
-   "status": 503,
+   "status": 404,
    "final_url": "https://fhiso.org/TR/elf-serialisation",
-   "title": "Temporarily Unavailable - Family History Information Standards Organisation",
+   "title": "",
    "error": ""
   },
   "repo": null,
   "verdict": "manual",
   "reason": "Cloudflare challenge blocks bots; the 2023-12-02 Wayback Machine snapshot was read and describes the Extended Legacy Format serialisation draft.",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 14,
@@ -278,7 +278,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 15,
@@ -301,7 +301,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 16,
@@ -324,7 +324,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 17,
@@ -347,7 +347,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 18,
@@ -370,7 +370,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 19,
@@ -393,7 +393,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 20,
@@ -415,8 +415,8 @@
    "language": "Python"
   },
   "verdict": "stale",
-  "reason": "last push 34 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 35 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 21,
@@ -439,7 +439,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 22,
@@ -461,8 +461,8 @@
    "language": "Java"
   },
   "verdict": "stale",
-  "reason": "last push 41 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 42 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 23,
@@ -477,15 +477,15 @@
   "repo": {
    "full_name": "FamilySearch/gedcomx-java",
    "archived": false,
-   "pushed_at": "2026-10-26T16:39:19Z",
+   "pushed_at": "2026-12-10T20:13:10Z",
    "license": "Apache-2.0",
-   "stars": 61,
+   "stars": 63,
    "description": "Java support for GEDCOM X",
    "language": "Java"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 24,
@@ -500,7 +500,7 @@
   "repo": {
    "full_name": "elliotchance/gedcom",
    "archived": false,
-   "pushed_at": "2026-11-24T15:59:27Z",
+   "pushed_at": "2026-12-02T14:38:07Z",
    "license": "MIT",
    "stars": 124,
    "description": "👪 A Go library and CLI tools for encoding, decoding, traversing, merging, comparing, querying and publishing GEDCOM files.",
@@ -508,7 +508,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 25,
@@ -523,7 +523,7 @@
   "repo": {
    "full_name": "cacack/gedcom-go",
    "archived": false,
-   "pushed_at": "2026-11-26T01:07:49Z",
+   "pushed_at": "2026-12-21T11:02:39Z",
    "license": "MIT",
    "stars": 7,
    "description": "Lossless Go library for reading, writing, validating and converting GEDCOM 5.5/5.5.1/7.0 genealogy files",
@@ -531,7 +531,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 26,
@@ -548,13 +548,13 @@
    "archived": false,
    "pushed_at": "2026-06-19T13:48:33Z",
    "license": "MIT",
-   "stars": 5,
+   "stars": 6,
    "description": "A collection of Rust crates for working with GEDCOM X.",
    "language": "Rust"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 27,
@@ -576,8 +576,8 @@
    "language": "Rust"
   },
   "verdict": "stale",
-  "reason": "last push 46 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 47 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 28,
@@ -592,7 +592,7 @@
   "repo": {
    "full_name": "TheGeneGenieProject/GeneGenie.Gedcom",
    "archived": false,
-   "pushed_at": "2026-11-25T22:11:40Z",
+   "pushed_at": "2026-12-14T16:00:45Z",
    "license": "AGPL-3.0",
    "stars": 59,
    "description": "A .NET library for loading, saving, working with and analysing family trees stored in GEDCOM files.",
@@ -600,7 +600,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 29,
@@ -622,8 +622,8 @@
    "language": "C#"
   },
   "verdict": "stale",
-  "reason": "last push 43 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 44 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 30,
@@ -638,7 +638,7 @@
   "repo": {
    "full_name": "magicsunday/gedcom-parser",
    "archived": false,
-   "pushed_at": "2026-11-20T12:22:36Z",
+   "pushed_at": "2026-12-02T14:55:34Z",
    "license": "MIT",
    "stars": 2,
    "description": "A streaming, spec-conformant GEDCOM 5.5.1 and 7.0 parser with a fully typed model for PHP 8.3+",
@@ -646,7 +646,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 31,
@@ -669,7 +669,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 32,
@@ -692,7 +692,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 33,
@@ -714,8 +714,8 @@
    "language": "Ruby"
   },
   "verdict": "stale",
-  "reason": "last push 55 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 56 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 34,
@@ -730,7 +730,7 @@
   "repo": {
    "full_name": "vmiklos/ged2dot",
    "archived": false,
-   "pushed_at": "2026-11-01T13:12:34Z",
+   "pushed_at": "2026-12-01T18:38:01Z",
    "license": "MPL-2.0",
    "stars": 109,
    "description": "GEDCOM to Graphviz converter",
@@ -738,7 +738,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 35,
@@ -760,8 +760,8 @@
    "language": "Java"
   },
   "verdict": "stale",
-  "reason": "last push 31 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 32 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 36,
@@ -776,15 +776,15 @@
   "repo": {
    "full_name": "nigelhorne/ged2site",
    "archived": false,
-   "pushed_at": "2026-11-14T02:00:46Z",
+   "pushed_at": "2026-12-16T13:26:22Z",
    "license": "GPL-2.0",
-   "stars": 43,
+   "stars": 44,
    "description": "Create a family tree website from a Gedcom file",
    "language": "Perl"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 37,
@@ -801,13 +801,13 @@
    "archived": false,
    "pushed_at": "2026-09-07T18:26:36Z",
    "license": "MIT",
-   "stars": 23,
+   "stars": 24,
    "description": "Using GEDCOM in Python, build a map using Folium (heat and line) or kml. It will Geocode different types of places and allow you to update those discovered addresses with GPS values.   Includes GUI interface",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 38,
@@ -822,7 +822,7 @@
   "repo": {
    "full_name": "cacack/gedcom-cli",
    "archived": false,
-   "pushed_at": "2026-11-25T22:31:57Z",
+   "pushed_at": "2026-12-21T07:32:13Z",
    "license": "MIT",
    "stars": 0,
    "description": "Command-line tool for inspecting, validating and correcting GEDCOM genealogy files, built on gedcom-go",
@@ -830,7 +830,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 39,
@@ -847,13 +847,13 @@
    "archived": false,
    "pushed_at": "2026-04-08T20:54:24Z",
    "license": "MIT",
-   "stars": 804,
+   "stars": 811,
    "description": "family tree visualization built on top of d3",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 40,
@@ -868,15 +868,15 @@
   "repo": {
    "full_name": "PeWu/topola",
    "archived": false,
-   "pushed_at": "2026-11-25T17:51:40Z",
+   "pushed_at": "2026-12-20T23:13:39Z",
    "license": "Apache-2.0",
-   "stars": 123,
+   "stars": 124,
    "description": "Topola – online genealogy visualization",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 41,
@@ -893,13 +893,13 @@
    "archived": false,
    "pushed_at": "2024-05-14T09:32:56Z",
    "license": "MIT",
-   "stars": 558,
+   "stars": 559,
    "description": "A library for visualizing data trees with multiple parents, such as family trees. Built on top of D3.",
    "language": "JavaScript"
   },
   "verdict": "stale",
-  "reason": "last push 30 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 31 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 42,
@@ -914,15 +914,15 @@
   "repo": {
    "full_name": "erikbrinkman/d3-dag",
    "archived": false,
-   "pushed_at": "2026-11-23T00:52:41Z",
+   "pushed_at": "2026-12-01T19:55:34Z",
    "license": "MIT",
-   "stars": 1528,
+   "stars": 1541,
    "description": "Layout algorithms for visualizing directed acyclic graphs",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 43,
@@ -939,13 +939,13 @@
    "archived": false,
    "pushed_at": "2025-03-23T20:39:25Z",
    "license": "MIT",
-   "stars": 57,
+   "stars": 58,
    "description": "A tiny library for calculating specific JSON data to family tree nodes and connectors 🌳",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 44,
@@ -967,8 +967,8 @@
    "language": "TypeScript"
   },
   "verdict": "stale",
-  "reason": "last push 28 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 29 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 45,
@@ -991,7 +991,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 46,
@@ -1008,13 +1008,13 @@
    "archived": false,
    "pushed_at": "2022-12-23T11:24:38Z",
    "license": null,
-   "stars": 467,
+   "stars": 470,
    "description": "Plots family trees using JavaScript and Graphviz",
    "language": "JavaScript"
   },
   "verdict": "stale",
-  "reason": "last push 47 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 48 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 47,
@@ -1037,7 +1037,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 48,
@@ -1052,7 +1052,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 49,
@@ -1075,7 +1075,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 50,
@@ -1090,7 +1090,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 51,
@@ -1105,7 +1105,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 52,
@@ -1120,7 +1120,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 53,
@@ -1135,15 +1135,15 @@
   "repo": {
    "full_name": "magicsunday/webtrees-pedigree-chart",
    "archived": false,
-   "pushed_at": "2026-11-25T06:48:31Z",
+   "pushed_at": "2026-12-21T07:36:32Z",
    "license": "GPL-3.0",
-   "stars": 58,
+   "stars": 59,
    "description": "SVG pedigree chart module for the webtrees genealogy application — interactive D3.js tree visualization with multiple layouts and up to 25 generations.",
    "language": "PHP"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 54,
@@ -1158,15 +1158,15 @@
   "repo": {
    "full_name": "gramps-project/gramps",
    "archived": false,
-   "pushed_at": "2026-10-27T23:59:12Z",
+   "pushed_at": "2026-12-21T00:21:02Z",
    "license": "GPL-2.0",
-   "stars": 3211,
+   "stars": 3241,
    "description": "Source code for Gramps Genealogical program",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 55,
@@ -1181,15 +1181,15 @@
   "repo": {
    "full_name": "gramps-project/addons-source",
    "archived": false,
-   "pushed_at": "2026-11-25T21:07:18Z",
+   "pushed_at": "2026-12-18T21:20:25Z",
    "license": "GPL-2.0",
-   "stars": 113,
+   "stars": 112,
    "description": "Contributed 3rd party plugins for Gramps",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 56,
@@ -1204,15 +1204,15 @@
   "repo": {
    "full_name": "Serg-Norseman/GEDKeeper",
    "archived": false,
-   "pushed_at": "2026-11-25T21:29:18Z",
+   "pushed_at": "2026-12-20T16:01:31Z",
    "license": "GPL-3.0",
-   "stars": 217,
+   "stars": 227,
    "description": "GEDKeeper - program for work with personal genealogical database",
    "language": "C#"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 57,
@@ -1227,7 +1227,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 58,
@@ -1242,7 +1242,7 @@
   "repo": {
    "full_name": "michelesalvador/FamilyGem",
    "archived": false,
-   "pushed_at": "2026-10-18T16:13:09Z",
+   "pushed_at": "2026-12-04T13:35:09Z",
    "license": "GPL-3.0",
    "stars": 201,
    "description": "Android app for genealogical trees",
@@ -1250,7 +1250,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 59,
@@ -1265,15 +1265,15 @@
   "repo": {
    "full_name": "gramps-project/gramps-web",
    "archived": false,
-   "pushed_at": "2026-11-22T15:04:59Z",
+   "pushed_at": "2026-12-20T16:36:04Z",
    "license": "AGPL-3.0",
-   "stars": 1868,
+   "stars": 1937,
    "description": "Open Source Online Genealogy System",
    "language": "JavaScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 60,
@@ -1288,15 +1288,15 @@
   "repo": {
    "full_name": "fisharebest/webtrees",
    "archived": false,
-   "pushed_at": "2026-11-25T16:14:16Z",
+   "pushed_at": "2026-12-19T19:10:33Z",
    "license": "GPL-3.0",
-   "stars": 842,
+   "stars": 848,
    "description": "Online genealogy",
    "language": "PHP"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 61,
@@ -1311,15 +1311,15 @@
   "repo": {
    "full_name": "geneweb/geneweb",
    "archived": false,
-   "pushed_at": "2026-11-26T06:31:18Z",
+   "pushed_at": "2026-12-20T19:03:39Z",
    "license": "GPL-2.0",
-   "stars": 410,
+   "stars": 413,
    "description": "GeneWeb is a free (as in free speech) genealogy software with a web interface created by Daniel de Rauglaudre.",
    "language": "OCaml"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 62,
@@ -1334,15 +1334,15 @@
   "repo": {
    "full_name": "MGeurts/genealogy",
    "archived": false,
-   "pushed_at": "2026-11-23T09:01:34Z",
+   "pushed_at": "2026-12-11T09:12:44Z",
    "license": "MIT",
-   "stars": 373,
+   "stars": 379,
    "description": "Genealogy is a free and open-source family tree PHP application to record family members and their relationships, build with LARAVEL 13.",
    "language": "PHP"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 63,
@@ -1350,14 +1350,14 @@
   "url": "https://github.com/liberu-genealogy/genealogy-laravel",
   "http": {
    "status": 206,
-   "final_url": "https://github.com/liberusoftware/project-genealogy-laravel-filament",
-   "title": "GitHub - liberusoftware/project-genealogy-laravel-filament: Full genealogy and family tree building application using La",
+   "final_url": "https://github.com/liberusoftware/project-genealogy-laravel-php-filament",
+   "title": "GitHub - liberusoftware/project-genealogy-laravel-php-filament: Full genealogy and family tree building application usin",
    "error": ""
   },
   "repo": {
-   "full_name": "liberusoftware/project-genealogy-laravel-filament",
+   "full_name": "liberusoftware/project-genealogy-laravel-php-filament",
    "archived": false,
-   "pushed_at": "2026-11-23T03:35:18Z",
+   "pushed_at": "2026-12-21T03:32:59Z",
    "license": "MIT",
    "stars": 195,
    "description": "Full genealogy and family tree building application using Laravel 13, PHP 8.5, Filament 5 and Livewire 4",
@@ -1365,7 +1365,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 64,
@@ -1382,13 +1382,13 @@
    "archived": false,
    "pushed_at": "2025-12-12T20:30:35Z",
    "license": "MIT",
-   "stars": 288,
+   "stars": 289,
    "description": "Visually build and edit family trees online. Genea is a completely serverless solution for consuming and authoring GEDCOM genealogy data.",
    "language": "JavaScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 65,
@@ -1403,15 +1403,15 @@
   "repo": {
    "full_name": "bartfeenstra/betty",
    "archived": false,
-   "pushed_at": "2026-11-25T11:53:18Z",
+   "pushed_at": "2026-12-21T12:23:57Z",
    "license": "GPL-3.0",
-   "stars": 128,
+   "stars": 130,
    "description": "Betty visualizes and publishes your family history by building interactive, encyclopedia-like genealogy websites out of your Gramps and GEDCOM family trees",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 66,
@@ -1426,15 +1426,15 @@
   "repo": {
    "full_name": "homielab/giapha-os",
    "archived": false,
-   "pushed_at": "2026-11-22T00:25:44Z",
+   "pushed_at": "2026-12-21T08:09:18Z",
    "license": "MIT",
-   "stars": 278,
+   "stars": 309,
    "description": "An open-source family genealogy application with an intuitive interface for exploring family trees, managing members, and finding Vietnamese kinship terms.",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 67,
@@ -1451,13 +1451,13 @@
    "archived": false,
    "pushed_at": "2026-08-14T23:21:11Z",
    "license": "MIT",
-   "stars": 193,
+   "stars": 205,
    "description": "Professional genealogical tools for Obsidian. Interactive family charts, geographic maps, PDF reports, GEDCOM/Gramps import-export, evidence tracking, and fictional calendar support. Built for genealogists, historians, and worldbuilders.",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 68,
@@ -1472,7 +1472,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 69,
@@ -1495,7 +1495,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 70,
@@ -1510,7 +1510,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 71,
@@ -1525,15 +1525,15 @@
   "repo": {
    "full_name": "gramps-project/gramps-web-api",
    "archived": false,
-   "pushed_at": "2026-11-25T16:19:10Z",
+   "pushed_at": "2026-12-20T12:14:58Z",
    "license": "AGPL-3.0",
-   "stars": 234,
+   "stars": 239,
    "description": "A RESTful web API for Gramps - backend of Gramps Web",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 72,
@@ -1548,7 +1548,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 73,
@@ -1563,7 +1563,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 74,
@@ -1578,7 +1578,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 75,
@@ -1593,7 +1593,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 76,
@@ -1608,7 +1608,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 77,
@@ -1617,13 +1617,13 @@
   "http": {
    "status": 200,
    "final_url": "https://trove.nla.gov.au/about/create-something/using-api",
-   "title": "Using the API | Trove",
+   "title": "Making sure you're not a bot!",
    "error": ""
   },
   "repo": null,
-  "verdict": "pass",
-  "reason": "",
-  "checked": "2026-11-26"
+  "verdict": "fail",
+  "reason": "HTTP 200 (bot-blocked): add a note to data/manual-checks.json after checking by hand",
+  "checked": "2026-12-21"
  },
  {
   "id": 78,
@@ -1638,7 +1638,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 79,
@@ -1653,7 +1653,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 80,
@@ -1668,7 +1668,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 81,
@@ -1683,7 +1683,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 82,
@@ -1698,15 +1698,15 @@
   "repo": {
    "full_name": "coret/openarchieven-mcp-server",
    "archived": false,
-   "pushed_at": "2026-10-14T12:54:41Z",
+   "pushed_at": "2026-11-28T15:23:06Z",
    "license": null,
-   "stars": 4,
+   "stars": 5,
    "description": "MCP server for the Open Archives genealogical search engine.",
    "language": "TypeScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 83,
@@ -1721,7 +1721,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 84,
@@ -1736,7 +1736,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 85,
@@ -1751,22 +1751,22 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 86,
   "name": "ISOGG Wiki",
   "url": "https://isogg.org/wiki/",
   "http": {
-   "status": 403,
-   "final_url": "https://isogg.org/wiki/",
-   "title": "Just a moment...",
+   "status": 200,
+   "final_url": "https://isogg.org/wiki/Wiki_Welcome_Page",
+   "title": "ISOGG Wiki",
    "error": ""
   },
   "repo": null,
-  "verdict": "manual",
-  "reason": "Cloudflare challenge blocks bots; a web search on 2026-11-26 returned current isogg.org/wiki pages on haplogroups and DNA projects.",
-  "checked": "2026-11-26"
+  "verdict": "pass",
+  "reason": "",
+  "checked": "2026-12-21"
  },
  {
   "id": 87,
@@ -1781,7 +1781,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 88,
@@ -1804,7 +1804,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 89,
@@ -1819,7 +1819,7 @@
   "repo": {
    "full_name": "genid/Yleaf",
    "archived": false,
-   "pushed_at": "2026-11-04T16:13:06Z",
+   "pushed_at": "2026-12-18T17:55:47Z",
    "license": "GPL-3.0",
    "stars": 40,
    "description": "Yleaf software for human Y-chromosomal haplogroup inference from next generation sequencing data",
@@ -1827,7 +1827,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 90,
@@ -1850,7 +1850,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 91,
@@ -1872,8 +1872,8 @@
    "language": "Java"
   },
   "verdict": "stale",
-  "reason": "last push 29 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 30 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 92,
@@ -1888,7 +1888,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 93,
@@ -1903,7 +1903,7 @@
   "repo": null,
   "verdict": "manual",
   "reason": "Bot-blocked (403); a web search on 2026-11-26 returned snpedia.com and bots.snpedia.com pages describing SNPedia as a human-genetics wiki.",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 94,
@@ -1918,15 +1918,15 @@
   "repo": {
    "full_name": "moj-analytical-services/splink",
    "archived": false,
-   "pushed_at": "2026-11-25T14:33:56Z",
+   "pushed_at": "2026-12-18T14:33:33Z",
    "license": "MIT",
-   "stars": 2604,
+   "stars": 2645,
    "description": "Fast, accurate and scalable probabilistic data linkage with support for multiple SQL backends",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 95,
@@ -1943,13 +1943,13 @@
    "archived": false,
    "pushed_at": "2025-07-29T00:18:20Z",
    "license": "MIT",
-   "stars": 4531,
+   "stars": 4536,
    "description": ":id: A python library for accurate and scalable fuzzy matching, record deduplication and entity-resolution.",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 96,
@@ -1966,13 +1966,13 @@
    "archived": false,
    "pushed_at": "2024-02-21T18:15:38Z",
    "license": "BSD-3-Clause",
-   "stars": 1065,
+   "stars": 1066,
    "description": "A powerful and modular toolkit for record linkage and duplicate detection in Python",
    "language": "Python"
   },
   "verdict": "stale",
-  "reason": "last push 33 months ago; kept as stable reference",
-  "checked": "2026-11-26"
+  "reason": "last push 34 months ago; kept as stable reference",
+  "checked": "2026-12-21"
  },
  {
   "id": 97,
@@ -1989,13 +1989,13 @@
    "archived": false,
    "pushed_at": "2026-10-16T02:28:16Z",
    "license": "MIT",
-   "stars": 2234,
+   "stars": 2235,
    "description": "🪼 a python library for doing approximate and phonetic matching of strings.",
    "language": "Jupyter Notebook"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 98,
@@ -2010,15 +2010,15 @@
   "repo": {
    "full_name": "derek73/python-nameparser",
    "archived": false,
-   "pushed_at": "2026-11-23T19:51:46Z",
+   "pushed_at": "2026-12-15T07:37:25Z",
    "license": null,
-   "stars": 721,
+   "stars": 723,
    "description": "Parse human names into title, given, middle, family, suffix, nickname and maiden name. Typed, zero-dependency, CJK-aware.",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 99,
@@ -2033,14 +2033,14 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 100,
   "name": "eScriptorium",
   "url": "https://gitlab.com/scripta/escriptorium",
   "http": {
-   "status": 200,
+   "status": 206,
    "final_url": "https://gitlab.com/scripta/escriptorium",
    "title": "Scripta / escriptorium · GitLab",
    "error": ""
@@ -2048,7 +2048,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 101,
@@ -2071,7 +2071,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 102,
@@ -2086,15 +2086,15 @@
   "repo": {
    "full_name": "benwbrum/fromthepage",
    "archived": false,
-   "pushed_at": "2026-11-22T18:55:03Z",
+   "pushed_at": "2026-12-18T17:24:34Z",
    "license": "AGPL-3.0",
-   "stars": 187,
+   "stars": 188,
    "description": "FromThePage is a wiki-like application for crowdsourcing transcription of handwritten documents.",
    "language": "Ruby"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 103,
@@ -2109,15 +2109,15 @@
   "repo": {
    "full_name": "mittagessen/kraken",
    "archived": false,
-   "pushed_at": "2026-11-21T15:09:54Z",
+   "pushed_at": "2026-12-04T11:42:48Z",
    "license": "Apache-2.0",
-   "stars": 1114,
+   "stars": 1134,
    "description": "OCR engine for all the languages",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 104,
@@ -2132,15 +2132,15 @@
   "repo": {
    "full_name": "tesseract-ocr/tesseract",
    "archived": false,
-   "pushed_at": "2026-11-25T22:14:53Z",
+   "pushed_at": "2026-12-21T09:17:13Z",
    "license": "Apache-2.0",
-   "stars": 77668,
+   "stars": 78020,
    "description": "Tesseract Open Source OCR Engine (main repository)",
    "language": "C++"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 105,
@@ -2155,15 +2155,15 @@
   "repo": {
    "full_name": "Calamari-OCR/calamari",
    "archived": false,
-   "pushed_at": "2026-06-23T22:11:57Z",
+   "pushed_at": "2026-12-07T16:10:23Z",
    "license": "GPL-3.0",
-   "stars": 1204,
+   "stars": 1207,
    "description": "Line based ATR Engine based on OCRopy",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 106,
@@ -2178,15 +2178,15 @@
   "repo": {
    "full_name": "knaw-huc/loghi",
    "archived": false,
-   "pushed_at": "2026-10-28T15:58:32Z",
+   "pushed_at": "2026-12-02T14:34:17Z",
    "license": "MIT",
-   "stars": 163,
+   "stars": 164,
    "description": "Loghi is a comprehensive toolkit designed for Handwritten Text Recognition (HTR) and Optical Character Recognition (OCR), offering an accessible approach to transcribing historical documents and training models for specialized needs. ",
    "language": "Shell"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 107,
@@ -2203,13 +2203,13 @@
    "archived": false,
    "pushed_at": "2025-10-26T13:03:34Z",
    "license": "MIT",
-   "stars": 262,
+   "stars": 265,
    "description": "A deep learning toolkit specialized for handwritten document analysis",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 108,
@@ -2224,15 +2224,15 @@
   "repo": {
    "full_name": "mindee/doctr",
    "archived": false,
-   "pushed_at": "2026-11-24T14:47:13Z",
+   "pushed_at": "2026-12-21T12:16:03Z",
    "license": "Apache-2.0",
-   "stars": 6443,
+   "stars": 6474,
    "description": "docTR (Document Text Recognition) - a seamless, high-performing & accessible library for OCR-related tasks powered by Deep Learning. Ongoing development and maintenance by t2k.",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 109,
@@ -2247,7 +2247,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 110,
@@ -2262,7 +2262,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 111,
@@ -2277,15 +2277,15 @@
   "repo": {
    "full_name": "tropy/tropy",
    "archived": false,
-   "pushed_at": "2026-11-26T08:27:23Z",
+   "pushed_at": "2026-12-18T14:34:22Z",
    "license": null,
-   "stars": 1173,
+   "stars": 1177,
    "description": "Research photo management",
    "language": "JavaScript"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 112,
@@ -2300,7 +2300,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 113,
@@ -2315,7 +2315,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 114,
@@ -2330,15 +2330,15 @@
   "repo": {
    "full_name": "komoot/photon",
    "archived": false,
-   "pushed_at": "2026-11-23T15:14:17Z",
+   "pushed_at": "2026-12-15T09:22:07Z",
    "license": "Apache-2.0",
-   "stars": 3216,
+   "stars": 3286,
    "description": "an open source geocoder for openstreetmap data",
    "language": "Java"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 115,
@@ -2355,13 +2355,13 @@
    "archived": false,
    "pushed_at": "2026-07-24T17:51:08Z",
    "license": "MIT",
-   "stars": 3608,
+   "stars": 3614,
    "description": "Pelias is a modular open-source geocoder using Elasticsearch.",
    "language": "Twig"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 116,
@@ -2378,13 +2378,13 @@
    "archived": false,
    "pushed_at": "2026-07-12T19:49:44Z",
    "license": "MIT",
-   "stars": 4874,
+   "stars": 4872,
    "description": "Geocoding library for Python.",
    "language": "Python"
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 117,
@@ -2399,7 +2399,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 118,
@@ -2414,7 +2414,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 119,
@@ -2429,7 +2429,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 120,
@@ -2444,7 +2444,7 @@
   "repo": null,
   "verdict": "manual",
   "reason": "Serves a bot check page; a web search on 2026-11-26 returned gov.genealogy.net pages describing a free gazetteer run by the Verein fuer Computergenealogie.",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 121,
@@ -2452,29 +2452,29 @@
   "url": "https://www.getty.edu/research/tools/vocabularies/tgn/",
   "http": {
    "status": 200,
-   "final_url": "https://www.getty.edu/research/tools/vocabularies/tgn/",
-   "title": "Getty Thesaurus of Geographic Names (Getty Research Institute)",
+   "final_url": "https://www.getty.edu/research/vocabularies/tgn",
+   "title": "Getty Vocabularies Online | Getty",
    "error": ""
   },
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 122,
   "name": "Atlas of Historical County Boundaries",
   "url": "https://publications.newberry.org/ahcb/",
   "http": {
-   "status": 206,
+   "status": 0,
    "final_url": "https://publications.newberry.org/ahcb/",
-   "title": "Atlas of Historical County Boundaries",
-   "error": ""
+   "title": "",
+   "error": "curl: (28) Connection timed out after 30001 milliseconds\ncurl: (28) Connection timed out after 30002 milliseconds\ncurl: (28) Connection timed out after 30002 mi"
   },
   "repo": null,
-  "verdict": "pass",
-  "reason": "",
-  "checked": "2026-11-26"
+  "verdict": "fail",
+  "reason": "HTTP no response curl: (28) Connection timed out after 30001 milliseconds\ncurl: (28) Connection timed out after 30002 milliseconds\ncurl: (28) Connection timed out after 30002 mi",
+  "checked": "2026-12-21"
  },
  {
   "id": 123,
@@ -2489,22 +2489,22 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 124,
   "name": "A Vision of Britain through Time",
   "url": "https://www.visionofbritain.org.uk/",
   "http": {
-   "status": 200,
+   "status": 0,
    "final_url": "https://www.visionofbritain.org.uk/",
-   "title": "A Vision of Britain through Time | Your national on-line library for local history | Maps, Statistics, Travel Writing an",
-   "error": ""
+   "title": "",
+   "error": "curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed"
   },
   "repo": null,
-  "verdict": "pass",
-  "reason": "",
-  "checked": "2026-11-26"
+  "verdict": "fail",
+  "reason": "HTTP no response curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed",
+  "checked": "2026-12-21"
  },
  {
   "id": 125,
@@ -2519,7 +2519,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 126,
@@ -2534,7 +2534,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 127,
@@ -2549,7 +2549,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 128,
@@ -2564,7 +2564,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 129,
@@ -2579,7 +2579,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 130,
@@ -2594,7 +2594,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 131,
@@ -2609,7 +2609,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 132,
@@ -2624,7 +2624,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 133,
@@ -2639,7 +2639,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 134,
@@ -2654,7 +2654,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 135,
@@ -2669,7 +2669,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 136,
@@ -2684,7 +2684,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 137,
@@ -2707,7 +2707,7 @@
   },
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 138,
@@ -2722,7 +2722,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 139,
@@ -2737,7 +2737,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 140,
@@ -2752,7 +2752,7 @@
   "repo": null,
   "verdict": "manual",
   "reason": "Serves a bot interstitial; a web search on 2026-11-26 returned familysearch.org/en/wiki pages for research guides.",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 141,
@@ -2767,7 +2767,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 142,
@@ -2782,7 +2782,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 143,
@@ -2797,7 +2797,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 144,
@@ -2812,7 +2812,7 @@
   "repo": null,
   "verdict": "manual",
   "reason": "Cloudflare challenge blocks bots; the 2026-10-05 Wayback Machine snapshot was read and is the Gramps Developers Portal.",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 145,
@@ -2827,7 +2827,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 146,
@@ -2842,7 +2842,7 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  },
  {
   "id": 147,
@@ -2857,6 +2857,6 @@
   "repo": null,
   "verdict": "pass",
   "reason": "",
-  "checked": "2026-11-26"
+  "checked": "2026-12-21"
  }
 ]
