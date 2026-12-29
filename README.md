@@ -6,7 +6,7 @@ This list is for people who write genealogy software, not for people researching
 
 Looking for a GEDCOM parser, a GEDCOM 7 or GEDCOM X library, a family tree chart library for JavaScript or Python, a genealogy API (FamilySearch, WikiTree, Geni, national archives), a DNA segment or kinship tool, handwriting recognition for historical records, or a historical gazetteer? Each is a section below, and each API entry states its auth and rate limits.
 
-Every one of the 148 entries was checked against the live web on 2026-11-26: the URL answers, GitHub repositories are not archived, and descriptions restate what the project or page says about itself. [How entries are verified](docs/METHODOLOGY.md) and how this list differs from the older GEDCOM and genealogy lists are written down.
+Every one of the 149 entries was checked against the live web on 2026-12-29: the URL answers, GitHub repositories are not archived, and descriptions restate what the project or page says about itself. [How entries are verified](docs/METHODOLOGY.md) and how this list differs from the older GEDCOM and genealogy lists are written down.
 
 How to read an entry:
 
@@ -74,6 +74,7 @@ How to read an entry:
 - [python-gedcom7](https://github.com/DavidMStraub/python-gedcom7) - Python parser and serializer for GEDCOM 7. *MIT, last push 2026-11.*
 - [ged4py](https://github.com/andy-z/ged4py) - Python parser for GEDCOM 5.5.1 that reads UTF-8, ASCII and ANSEL and is designed for large files. *MIT, last push 2026-09.*
 - [python-gedcom](https://github.com/madprime/python-gedcom) - Python module for parsing, analyzing and manipulating GEDCOM files. *GPL-2.0, last push 2024-01, low activity.*
+- [open-genealogy-kit](https://github.com/ParaProServices/open-genealogy-kit) - Free Python toolkit and read-only MCP server for genealogy: checks GEDCOM files, hides living people by default, checks evidence and DNA matches, formats citations, and lists 61 archives and directories in 19 countries. *MIT, last push 2026-12.*
 
 ### Java and Kotlin
 

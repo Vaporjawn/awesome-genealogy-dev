@@ -2858,5 +2858,28 @@
   "verdict": "pass",
   "reason": "",
   "checked": "2026-11-26"
+ },
+ {
+  "id": 148,
+  "name": "open-genealogy-kit",
+  "url": "https://github.com/ParaProServices/open-genealogy-kit",
+  "http": {
+   "status": 206,
+   "final_url": "https://github.com/ParaProServices/open-genealogy-kit",
+   "title": "GitHub - ParaProServices/open-genealogy-kit: Pure-Python genealogy toolkit & privacy-first read-only MCP server: GEDCOM ",
+   "error": ""
+  },
+  "repo": {
+   "full_name": "ParaProServices/open-genealogy-kit",
+   "archived": false,
+   "pushed_at": "2026-12-29T06:12:04Z",
+   "license": "MIT",
+   "stars": 3,
+   "description": "Pure-Python genealogy toolkit & privacy-first read-only MCP server: GEDCOM 5.5.1/7.0, GPS proof standard, Shared cM v4 DNA, X-DNA, Evidence Explained citations, and open archive search.",
+   "language": "Python"
+  },
+  "verdict": "pass",
+  "reason": "",
+  "checked": "2026-12-29"
  }
 ]
